@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import "tailwindcss";
+
+:root {
+  --primary: #6d28d9;
+  --primary-dark: #4c1d95;
+  --secondary: #ede9fe;
+
+  --background: #faf9fc;
+  --surface: #ffffff;
+
+  --text: #211a2b;
+  --muted: #746c7b;
+  --border: #e9e4ef;
+
+  --success: #15803d;
+  --error: #dc2626;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
