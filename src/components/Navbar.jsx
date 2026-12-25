@@ -1,35 +1,42 @@
 import { NavLink, Link } from "react-router";
-import Home from "../pages/Home";
-import About from "../pages/About";
-import CreatePost from "../pages/CreatePost";
+
 const Navbar = () => {
   return (
-    <>
-      <nav>
-        <Link to="/">BlogSpace</Link>
+    <nav className="navbar">
+      <Link to="/" className="navbar-logo">
+        BlogSpace
+      </Link>
 
-        <div>
-          <NavLink
-            to="/"
-            className={({ isActive }) => (isActive ? "active" : "inactive")}
-          >
-            Home
-          </NavLink>
-          <NavLink
-            to="/about"
-            className={({ isActive }) => (isActive ? "active" : "inactive")}
-          >
-            About
-          </NavLink>
-          <NavLink
-            to="/new"
-            className={({ isActive }) => (isActive ? "active" : "inactive")}
-          >
-            Create Post{" "}
-          </NavLink>
-        </div>
-      </nav>
-    </>
+      <div className="navbar-links">
+        <NavLink
+          to="/"
+          end
+          className={({ isActive }) =>
+            `navbar-link ${isActive ? "active" : "inactive"}`
+          }
+        >
+          Home
+        </NavLink>
+
+        <NavLink
+          to="/about"
+          className={({ isActive }) =>
+            `navbar-link ${isActive ? "active" : "inactive"}`
+          }
+        >
+          About
+        </NavLink>
+
+        <NavLink
+          to="/new"
+          className={({ isActive }) =>
+            `navbar-link ${isActive ? "active" : "inactive"}`
+          }
+        >
+          Create Post
+        </NavLink>
+      </div>
+    </nav>
   );
 };
 
