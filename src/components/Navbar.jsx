@@ -3,19 +3,21 @@ import { NavLink, Link } from "react-router";
 const Navbar = () => {
   return (
     <nav className="navbar">
+     
       <Link to="/" className="navbar-logo">
         BlogSpace
       </Link>
 
+  
       <div className="navbar-links">
         <NavLink
-          to="/"
+          to="/posts"
           end
           className={({ isActive }) =>
             `navbar-link ${isActive ? "active" : "inactive"}`
           }
         >
-          Home
+          Posts
         </NavLink>
 
         <NavLink
